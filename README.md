@@ -1,5 +1,7 @@
 # SSRI neurogenesis model
 
+[Versioned model and reproducibility files](https://github.com/vxxqv/ssri-neurogenesis-multiscale/releases/tag/v2.0.3)
+
 This project asks a simple question: does producing more new hippocampal cells always produce more useful neurogenesis? It combines an exact stochastic lineage model with six public mouse and rat transcriptomic datasets. No new animal or human experiment was performed.
 
 ## What the model does
